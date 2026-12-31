@@ -2,11 +2,11 @@
 
 > [!IMPORTANT]
 > **This plugin is no longer maintained — MotdX is unmaintained.**
-> All MotdX features have been merged into **[ChatInfo](https://github.com/marcin0816/chatinfo/releases/latest)** (one JAR, one shared \config.yml\, the in-game MOTD editor \/chatinfo motd\, and the compatibility \/motdx\ commands).
+> All MotdX features have been merged into **[ChatInfo](https://github.com/marcin0816/chatinfo/releases/latest)** (one JAR, one shared `config.yml`, the in-game MOTD editor `/chatinfo motd`, and the compatibility `/motdx` commands).
 >
 > MotdX will not receive any further bug fixes, updates, or releases. This repository remains online as an archive for reference only.
 >
-> **Migration:** stop the server, back up \plugins/MotdX/config.yml\, remove \motdx-*.jar\ from \plugins/\, and install the latest ChatInfo JAR from the [latest ChatInfo release](https://github.com/marcin0816/chatinfo/releases/latest). Your MOTD settings, icons, and premium data will be migrated automatically to \plugins/ChatInfo/\.
+> **Migration:** stop the server, back up `plugins/MotdX/config.yml`, remove `motdx-*.jar` from `plugins/`, and install the latest ChatInfo JAR from the [latest ChatInfo release](https://github.com/marcin0816/chatinfo/releases/latest). Your MOTD settings, icons, and premium data will be migrated automatically to `plugins/ChatInfo/`.
 
 Animated MOTD plugin for Paper servers with MiniMessage support, multiple animation modes, server icon cycling, ActionBar messages, time-based schedules, and premium account detection.
 
